@@ -23,11 +23,11 @@ This is the trust signal: the summary you read here was derived from the documen
 
 ## Browse the library
 
-**746 regulations · 743 indexed in FTK (100%) · snapshot 2026-11-07**
+**747 regulations · 744 indexed in FTK (100%) · snapshot 2026-11-14**
 
 | # | Category | Sub-categories | Instruments |
 | :-- | :-- | :-- | :-- |
-| 1 | [Fundamental Labor Law & General Administration](01-fundamental-labor-law-general-administration/README.md) | 3 | 39 |
+| 1 | [Fundamental Labor Law & General Administration](01-fundamental-labor-law-general-administration/README.md) | 3 | 40 |
 | 2 | [Employment Contracts, Hiring & Staff Administration](02-employment-contracts-hiring-staff-administration/README.md) | 3 | 21 |
 | 3 | [Remuneration, Seniority & Financial Benefits](03-remuneration-seniority-financial-benefits/README.md) | 3 | 34 |
 | 4 | [Working Hours, Leave & Holidays](04-working-hours-leave-holidays/README.md) | 3 | 42 |
