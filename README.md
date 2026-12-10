@@ -23,14 +23,14 @@ This is the trust signal: the summary you read here was derived from the documen
 
 ## Browse the library
 
-**747 regulations · 744 indexed in FTK (100%) · snapshot 2026-11-14**
+**749 regulations · 746 indexed in FTK (100%) · snapshot 2026-12-10**
 
 | # | Category | Sub-categories | Instruments |
 | :-- | :-- | :-- | :-- |
 | 1 | [Fundamental Labor Law & General Administration](01-fundamental-labor-law-general-administration/README.md) | 3 | 40 |
 | 2 | [Employment Contracts, Hiring & Staff Administration](02-employment-contracts-hiring-staff-administration/README.md) | 3 | 21 |
 | 3 | [Remuneration, Seniority & Financial Benefits](03-remuneration-seniority-financial-benefits/README.md) | 3 | 34 |
-| 4 | [Working Hours, Leave & Holidays](04-working-hours-leave-holidays/README.md) | 3 | 42 |
+| 4 | [Working Hours, Leave & Holidays](04-working-hours-leave-holidays/README.md) | 3 | 43 |
 | 5 | [Occupational Safety and Health (OSH)](05-occupational-safety-and-health-osh/README.md) | 3 | 51 |
 | 6 | [National Social Security Fund (NSSF)](06-national-social-security-fund-nssf/README.md) | 7 | 179 |
 | 7 | [Foreign Workforce Management](07-foreign-workforce-management/README.md) | 3 | 43 |
@@ -39,7 +39,7 @@ This is the trust signal: the summary you read here was derived from the documen
 | 10 | [Compliance, Labor Inspections & Penalties](10-compliance-labor-inspections-penalties/README.md) | 3 | 38 |
 | 11 | [Crisis Management & COVID-19 Interventions](11-crisis-management-covid-19-interventions/README.md) | 3 | 18 |
 | 12 | [Education & Vocational Training](12-education-vocational-training/README.md) | 7 | 144 |
-| 13 | [Overseas Employment & Recruitment Agencies](13-overseas-employment-recruitment-agencies/README.md) | 3 | 41 |
+| 13 | [Overseas Employment & Recruitment Agencies](13-overseas-employment-recruitment-agencies/README.md) | 3 | 42 |
 
 Each category folder has its own `README.md` index, and each sub-category folder holds one Markdown note per regulation.
 

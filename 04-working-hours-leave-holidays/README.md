@@ -26,6 +26,7 @@ Part of the [Awesome Cambodian Labour Law](../README.md) index.
 | 2002-04-11 | Prakas No. 100/02 MOSALVY | [Suspension of Weekly Day Off](b-weekly-day-off-special-leave/prakas-no-100-02-mosalvy-suspension-of-weekly-day-off.md) | Superseded | `161159` |
 | 2003-01-02 | Notice No. 01 MOSALVY | [Leave to Vote in the 2003 National Assembly Elections](b-weekly-day-off-special-leave/notice-no-01-mosalvy-leave-to-vote-in-the-2003-national-assembly-elections.md) | Active | `161437` |
 | 2020-02-21 | Instruction No. 010/20 MLVT/SNN.KhL | [Payment for Special Leaves](b-weekly-day-off-special-leave/instruction-no-010-20-mlvt-snn-khl-payment-for-special-leaves.md) | Unknown | `161212` |
+| 2026-10-30 | Prakas No. 263 K.B/Pr.K | [Special Leave for Workers](b-weekly-day-off-special-leave/prakas-no-263-k-b-pr-k-special-leave-for-workers.md) | Active | `167511` |
 
 ## C. Public Holidays
 
