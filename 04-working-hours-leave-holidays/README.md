@@ -27,6 +27,7 @@ Part of the [Awesome Cambodian Labour Law](../README.md) index.
 | 2003-01-02 | Notice No. 01 MOSALVY | [Leave to Vote in the 2003 National Assembly Elections](b-weekly-day-off-special-leave/notice-no-01-mosalvy-leave-to-vote-in-the-2003-national-assembly-elections.md) | Active | `161437` |
 | 2020-02-21 | Instruction No. 010/20 MLVT/SNN.KhL | [Payment for Special Leaves](b-weekly-day-off-special-leave/instruction-no-010-20-mlvt-snn-khl-payment-for-special-leaves.md) | Unknown | `161212` |
 | 2026-10-30 | Prakas No. 263 K.B/Pr.K | [Special Leave for Workers](b-weekly-day-off-special-leave/prakas-no-263-k-b-pr-k-special-leave-for-workers.md) | Active | `167511` |
+| 2020-02-21 | Letter No. 071 Kb/AK/Athik | [Proportional Calculation of Annual Leave](b-weekly-day-off-special-leave/letter-no-071-kb-ak-athik-proportional-calculation-of-annual-leave.md) | Active | `167589` |
 
 ## C. Public Holidays
 

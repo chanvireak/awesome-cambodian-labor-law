@@ -19,6 +19,7 @@ Part of the [Awesome Cambodian Labour Law](../README.md) index.
 | 2020-12-31 | Prakas No. 433/20 | [Agreement on Health Check Services for Cambodian Workers](a-medical-infrastructure-infirmaries-medical-check-ups/prakas-no-433-20-agreement-on-health-check-services-for-cambodian-workers.md) | Active | `161264` |
 | 2025-01-14 | Decision No. 001/25 | [Appointment of National Occupational Safety and Health Committee Members](a-medical-infrastructure-infirmaries-medical-check-ups/decision-no-001-25-appointment-of-national-occupational-safety-and-health-commit.md) | Active | `161266` |
 | 2020-03-30 | Prakas No. 020 | [Physical Examination of Khmer Workers and Employees](a-medical-infrastructure-infirmaries-medical-check-ups/prakas-no-020-physical-examination-of-khmer-workers-and-employees.md) | Active | `121542` |
+| 2017-07-31 | Guideline (unnumbered) MLVT | [Establishment of Enterprise Infirmaries](a-medical-infrastructure-infirmaries-medical-check-ups/guideline-unnumbered-mlvt-establishment-of-enterprise-infirmaries.md) | Active | `124153` |
 
 ## B. General Workplace Hygiene, Environment & Safety
 
